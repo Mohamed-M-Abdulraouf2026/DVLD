@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.14.37806.7
+# SQL Server Management Studio Version 22
+VisualStudioVersion = 18.1.11304.174 d18.0
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DVLD_DataAccess", "DVLD_DataAccess\DVLD_DataAccess.csproj", "{AC31A55D-CB98-4C80-892D-A76CFC41B3DE}"
 EndProject
@@ -12,21 +12,28 @@ EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
+		Default|Any CPU = Default|Any CPU
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
 		{AC31A55D-CB98-4C80-892D-A76CFC41B3DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{AC31A55D-CB98-4C80-892D-A76CFC41B3DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC31A55D-CB98-4C80-892D-A76CFC41B3DE}.Default|Any CPU.ActiveCfg = Release|Any CPU
 		{AC31A55D-CB98-4C80-892D-A76CFC41B3DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{AC31A55D-CB98-4C80-892D-A76CFC41B3DE}.Release|Any CPU.Build.0 = Release|Any CPU
 		{8847A68D-374A-43AF-B4C2-712D920B58A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{8847A68D-374A-43AF-B4C2-712D920B58A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8847A68D-374A-43AF-B4C2-712D920B58A8}.Default|Any CPU.ActiveCfg = Release|Any CPU
 		{8847A68D-374A-43AF-B4C2-712D920B58A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{8847A68D-374A-43AF-B4C2-712D920B58A8}.Release|Any CPU.Build.0 = Release|Any CPU
 		{01ADF58F-9E00-4AEA-A64A-B7B9655626C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{01ADF58F-9E00-4AEA-A64A-B7B9655626C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01ADF58F-9E00-4AEA-A64A-B7B9655626C1}.Default|Any CPU.ActiveCfg = Release|Any CPU
 		{01ADF58F-9E00-4AEA-A64A-B7B9655626C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{01ADF58F-9E00-4AEA-A64A-B7B9655626C1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1131403F-5235-4F77-8268-56F9EDA48A21}.Debug|Any CPU.ActiveCfg = Default
+		{1131403F-5235-4F77-8268-56F9EDA48A21}.Default|Any CPU.ActiveCfg = Default
+		{1131403F-5235-4F77-8268-56F9EDA48A21}.Release|Any CPU.ActiveCfg = Default
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
