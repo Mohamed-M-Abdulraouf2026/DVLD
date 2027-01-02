@@ -109,7 +109,7 @@
             this.retakeTestToolStripMenuItem});
             this.drivingLicensesServicesToolStripMenuItem.Image = global::DVLD.Properties.Resources.Driver_License_48;
             this.drivingLicensesServicesToolStripMenuItem.Name = "drivingLicensesServicesToolStripMenuItem";
-            this.drivingLicensesServicesToolStripMenuItem.Size = new System.Drawing.Size(225, 22);
+            this.drivingLicensesServicesToolStripMenuItem.Size = new System.Drawing.Size(273, 70);
             this.drivingLicensesServicesToolStripMenuItem.Text = "Driving Licenses Services";
             // 
             // newDrivingLicenseToolStripMenuItem
@@ -193,7 +193,7 @@
             this.internationalDrivingLicenseApplicationsToolStripMenuItem});
             this.toolStripMenuItem1.Image = global::DVLD.Properties.Resources.Applications;
             this.toolStripMenuItem1.Name = "toolStripMenuItem1";
-            this.toolStripMenuItem1.Size = new System.Drawing.Size(225, 22);
+            this.toolStripMenuItem1.Size = new System.Drawing.Size(273, 70);
             this.toolStripMenuItem1.Text = "Manage Applications";
             // 
             // localDrivingLicenseApplicationsToolStripMenuItem
@@ -222,7 +222,7 @@
             this.realseDetainedLicenseToolStripMenuItem});
             this.toolStripMenuItem2.Image = global::DVLD.Properties.Resources.Detain_512;
             this.toolStripMenuItem2.Name = "toolStripMenuItem2";
-            this.toolStripMenuItem2.Size = new System.Drawing.Size(225, 22);
+            this.toolStripMenuItem2.Size = new System.Drawing.Size(273, 70);
             this.toolStripMenuItem2.Text = "Detain Licenses";
             // 
             // manageDetainedToolStripMenuItem
@@ -259,7 +259,7 @@
             // 
             this.manageApplicationTypesToolStripMenuItem.Image = global::DVLD.Properties.Resources.Application_Types_512;
             this.manageApplicationTypesToolStripMenuItem.Name = "manageApplicationTypesToolStripMenuItem";
-            this.manageApplicationTypesToolStripMenuItem.Size = new System.Drawing.Size(225, 22);
+            this.manageApplicationTypesToolStripMenuItem.Size = new System.Drawing.Size(273, 70);
             this.manageApplicationTypesToolStripMenuItem.Text = "Manage Application Types";
             this.manageApplicationTypesToolStripMenuItem.Click += new System.EventHandler(this.manageApplicationTypesToolStripMenuItem_Click);
             // 
@@ -267,7 +267,7 @@
             // 
             this.manageTestTypesToolStripMenuItem.Image = global::DVLD.Properties.Resources.TestType_512;
             this.manageTestTypesToolStripMenuItem.Name = "manageTestTypesToolStripMenuItem";
-            this.manageTestTypesToolStripMenuItem.Size = new System.Drawing.Size(225, 22);
+            this.manageTestTypesToolStripMenuItem.Size = new System.Drawing.Size(273, 70);
             this.manageTestTypesToolStripMenuItem.Text = "Manage Test Types";
             this.manageTestTypesToolStripMenuItem.Click += new System.EventHandler(this.manageTestTypesToolStripMenuItem_Click);
             // 
